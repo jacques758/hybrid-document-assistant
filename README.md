@@ -32,7 +32,7 @@ flowchart LR
 
 ## Try it
 
-Live demo: **Deployment pending final Streamlit authorization.** Retrieval-only mode will remain usable without a key.
+Live demo: [hybrid-document-assistant.streamlit.app](https://hybrid-document-assistant.streamlit.app/). Retrieval-only mode is usable without an API key.
 
 ```bash
 python -m venv .venv
@@ -86,4 +86,3 @@ Employees receive twenty days of annual vacation [S3].
 Sources
 [S3] employee-handbook.pdf, page 8
 ```
-
