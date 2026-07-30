@@ -6,11 +6,9 @@ __pycache__/
 htmlcov/
 .venv/
 venv/
+*.egg-info/
 .env
 .streamlit/secrets.toml
 uploads/
 *.pdf
 *.docx
-*.txt
-!tests/fixtures/*.txt
-
